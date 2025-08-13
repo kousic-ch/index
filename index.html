@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kousic Chakka | Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+    /* General Styling */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: 'Georgia', serif;
+        background: #1a1a1a; /* Clean dark background */
+        color: #eaeaea;
+        line-height: 1.6;
+        overflow-x: hidden;
+        filter: sepia(15%);
+    }
+    header {
+        background: rgba(30, 30, 30, 0.95);
+        position: fixed;
+        width: 100%;
+        padding: 15px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 1000;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    header h1 {
+        font-size: 1.8rem;
+        color: #f5f5f5;
+        font-family: 'Special Elite', cursive;
+        letter-spacing: 1px;
+    }
+    nav a {
+        color: #dcdcdc;
+        margin: 0 15px;
+        text-decoration: none;
+        transition: color 0.3s ease, text-shadow 0.3s ease;
+    }
+    nav a:hover {
+        color: #fff;
+        text-shadow: 0 0 5px rgba(255,255,255,0.4);
+    }
+    section {
+        padding: 70px 40px;
+        opacity: 0;
+        transform: translateY(50px);
+        transition: all 1s ease;
+        background: transparent;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    section.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        color: #f5f5f5;
+        border-left: 4px solid #aaa;
+        padding-left: 10px;
+        font-family: 'Special Elite', cursive;
+        letter-spacing: 0.5px;
+    }
+    .about p {
+        max-width: 800px;
+        margin-bottom: 20px;
+        color: #ccc;
+    }
+    .skills-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .skill {
+        background: rgba(255,255,255,0.05);
+        padding: 10px 15px;
+        border-radius: 5px;
+        transition: transform 0.3s, background 0.3s;
+        color: #ccc;
+        border: 1px solid rgba(255,255,255,0.1);
+    }
+    .skill:hover {
+        transform: scale(1.05);
+        background: rgba(255,255,255,0.15);
+        color: #fff;
+    }
+    .project {
+        background: rgba(255,255,255,0.05);
+        padding: 20px;
+        border-radius: 5px;
+        margin-bottom: 20px;
+        transition: transform 0.4s ease, background 0.3s ease;
+        border: 1px solid rgba(255,255,255,0.1);
+    }
+    .project:hover {
+        transform: translateY(-5px);
+        background: rgba(255,255,255,0.12);
+        color: #fff;
+    }
+    .certifications ul {
+        list-style: none;
+        padding-left: 0;
+    }
+    .certifications li {
+        background: rgba(255,255,255,0.05);
+        padding: 12px 15px;
+        border-radius: 5px;
+        margin-bottom: 10px;
+        transition: background 0.3s ease, transform 0.3s ease;
+        border: 1px solid rgba(255,255,255,0.1);
+    }
+    .certifications li:hover {
+        background: rgba(255,255,255,0.15);
+        transform: translateX(5px);
+    }
+    .certifications a {
+        color: #ccc;
+        text-decoration: none;
+    }
+    .certifications a:hover {
+        color: #fff;
+    }
+    .contact a {
+        color: #ccc;
+        display: inline-block;
+        margin-right: 20px;
+        font-size: 1.1rem;
+        transition: transform 0.3s, color 0.3s;
+    }
+    .contact a:hover {
+        transform: scale(1.1);
+        color: #fff;
+    }
+    footer {
+        background: rgba(30, 30, 30, 0.95);
+        text-align: center;
+        padding: 20px;
+        font-size: 0.9rem;
+        color: #888;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        font-family: 'Special Elite', cursive;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Kousic Chakka</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <p>Hi, I’m <strong>Kousic Chakka</strong>, a passionate Computer Science and Engineering student with a knack for solving problems and creating efficient solutions. My experience spans across full-stack development, machine learning, and modern web technologies.</p>
+    <p>With internships at leading organizations like Brainovision, Motioncut, and Indstacks, I’ve honed my technical expertise in Java, Python, and web development. I enjoy blending creativity with logic to build user-friendly applications that make an impact.</p>
+    <p>When I’m not coding, you’ll find me exploring tech trends, experimenting with backend designs, or diving into creative hobbies like cooking and reading.</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+        <div class="skill">Java</div>
+        <div class="skill">Python</div>
+        <div class="skill">C</div>
+        <div class="skill">SQL</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+        <h3>Online Banking System</h3>
+        <p>Developed a secure desktop application with ATM-based login using card number and PIN. Features included withdrawal, deposit, fast cash, PIN change, and mini statement.</p>
+    </div>
+    <div class="project">
+        <h3>Weather Prediction System</h3>
+        <p>Built a weather prediction model using Decision Tree and Random Forest algorithms to forecast temperature and rainfall trends with real-time API integration.</p>
+    </div>
+</section>
+
+<section id="certifications" class="certifications">
+    <h2>Certifications & Achievements</h2>
+    <ul>
+        <li><a href="certificates/deloitte.pdf" target="_blank">Deloitte – Cyber Job Simulation</a></li>
+        <li><a href="certificates/ibm.pdf" target="_blank">IBM – Introduction to Web Development</a></li>
+        <li><a href="certificates/cisco.pdf" target="_blank">CISCO - IT Essentials:PC hardware and software course</a></li>
+        <li><a href="certificates/brainovision.pdf" target="_blank">Java Full Stack Intern – Brainovision</a></li>
+        <li><a href="certificates/motioncut.pdf" target="_blank">Java Developer Intern – Motioncut</a></li>
+        <li><a href="certificates/indstacks.pdf" target="_blank">Web Developer Intern – Indstacks</a></li>
+    </ul>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <a href="mailto:chakkakousic@gmail.com"><i class="fas fa-envelope"></i> chakkakousic@gmail.com</a>
+    <a href="tel:+919963767714"><i class="fas fa-phone"></i> 9963767714</a>
+    <a href="https://www.linkedin.com/in/kousic-chakka-539233261" target="_blank"><i class="fab fa-linkedin"></i> chakkakousic</a>
+</section>
+
+<footer>
+    <p>&copy; 2025 Kousic Chakka | All Rights Reserved</p>
+</footer>
+
+<script>
+    const sections = document.querySelectorAll('section');
+    const revealSection = () => {
+        const triggerBottom = window.innerHeight * 0.85;
+        sections.forEach(sec => {
+            const sectionTop = sec.getBoundingClientRect().top;
+            if(sectionTop < triggerBottom) {
+                sec.classList.add('show');
+            }
+        });
+    }
+    window.addEventListener('scroll', revealSection);
+    revealSection();
+</script>
+
+</body>
+</html>
